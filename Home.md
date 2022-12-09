@@ -8,6 +8,6 @@ https://www.adafruit.com/product/367
 
 
 
-Prototyping folder: Useless things, ignore them
+**Prototyping folder:** Useless things, ignore them
 
-Firmware folder: Firmware duh
+**Firmware folder:** Firmware duh
