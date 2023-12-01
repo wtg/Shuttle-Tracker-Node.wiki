@@ -1,0 +1,3 @@
+The current status of the shuttle tracker nodes as of 12/01/2023 is unknown. Parking and Transportation has not done a good job keeping up with the shuttle trackers and their status. They may have gotten sloppy along with Yankee Trails in terms of managing the program. For the future, we plan to keep in contact with Yankee Trails more and not rely on P&T to relay communication. P&T initially showed initiative in the first few days, but they no longer have been deploying shuttle trackers.
+
+In late October, there were up to 5 buses being tracked in real time. Over time, the amount of functional nodes decreased due to them not being charged by P&T at the end of each day. We plan on eliminating the need for a middle man next sememster.
